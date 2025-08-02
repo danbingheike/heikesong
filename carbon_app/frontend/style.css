@@ -1,0 +1,30 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f0f4f8; /* 輕微的背景色 */
+}
+/* 隱藏滾動條但允許滾動 */
+body::-webkit-scrollbar {
+    display: none; /* For Chrome, Safari, and Opera */
+}
+body {
+    -ms-overflow-style: none; /* For Internet Explorer and Edge */
+    scrollbar-width: none; /* For Firefox */
+}
+/* 載入動畫 */
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+.loading-spinner {
+    border: 4px solid rgba(0, 0, 0, 0.1);
+    border-left-color: #22c55e; /* green-500 */
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    animation: spin 1s linear infinite;
+}
+/* 導航按鈕的 active 狀態 */
+.active-nav-btn {
+    background-color: #d1fae5; /* green-100 */
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+}
